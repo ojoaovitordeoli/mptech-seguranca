@@ -931,3 +931,42 @@ a{color:inherit}
 .hero .overline{font-size:11px}
 .hero h1{font-size:40px;line-height:1.1}
 }
+
+/* checkup 18/12 rodada 1 */
+section[id],.faq[id]{scroll-margin-top:84px}
+.v29-benefits .v16-b-item{justify-content:flex-start;gap:0}
+.v29-benefits .v16-b-item h3{margin:0 0 10px}
+@media(max-width:700px){
+.hero-seam::before{background:rgba(255,255,255,.38)!important;width:2px!important;box-shadow:none!important}
+.seam-handle{top:auto!important;bottom:12px!important;transform:translate(-50%,0)!important}
+}
+
+/* checkup 18/12 rodada 2 */
+.v16-results{padding-bottom:56px}
+.cs-reviews-cta{display:flex;justify-content:center;margin-left:auto;margin-right:auto;margin-top:30px;width:min(calc(100% - 28px),var(--max))}.cs-reviews-cta .pill{white-space:nowrap}
+.faq-more{margin:22px 0 0;color:#4f5660;font-size:15px}
+.faq-more a{color:#B04A00;font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:10px 0}
+.contact-direct{margin:6px 0 4px;display:inline-flex;align-items:center}
+.contact-intro .contact-phone{margin-top:22px}
+.v16-b-foot .pill{flex:none}
+@media(max-width:700px){
+.hero .pill{font-size:15px;padding-left:22px;padding-right:22px}
+.hero-cta .pill{min-width:0;width:100%;max-width:320px;justify-content:center}
+.contact-v11.section{padding-top:72px}
+.cs-reviews-cta .pill{width:100%}
+}
+
+/* checkup 18/12 rodada 3 */
+@media(max-width:700px){
+.cs-reviews-summary{padding:18px 16px;max-width:none}
+.cs-reviews-summary .cs-reviews-badge{display:none}
+.cs-reviews-summary .cs-google-word{font-size:24px}
+.cs-reviews-summary p{margin:6px 0}
+.cs-rating-date{display:block;margin-top:6px}
+.mobile-cta a{min-height:48px;display:flex;align-items:center;justify-content:center;font-size:15px}
+}
+
+/* alvos de toque >= 44px */
+.cs-review-link,.contact-phone a,.contact-map a,.privacy-note a,.privacy-box a,.header-actions .phone,.v16-footer-phone a{display:inline-flex;align-items:center;min-height:44px}
+.header-actions .phone{flex-direction:column;align-items:flex-start;justify-content:center}
+.cs-reviews-summary{align-items:center}
