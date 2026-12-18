@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mptech.kastion.com.br/sitemap.xml
+Sitemap: https://mptechseguranca.com.br/sitemap.xml
