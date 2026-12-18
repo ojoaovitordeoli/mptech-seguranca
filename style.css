@@ -977,3 +977,5 @@ section[id],.faq[id]{scroll-margin-top:84px}
 .cookie-bar button{min-height:44px;min-width:104px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;font:600 14px var(--body,inherit);cursor:pointer}
 .cookie-bar button:focus-visible{outline:3px solid #F07A1C;outline-offset:2px}
 @media(max-width:700px){.cookie-bar{flex-direction:column;align-items:stretch;bottom:88px}.cookie-bar div{justify-content:stretch}.cookie-bar button{flex:1}}
+/* topo no celular: o número fica no botão e na barra de baixo */
+@media(max-width:700px){header .phone,.nav .phone,.site-header .phone{display:none!important}}
