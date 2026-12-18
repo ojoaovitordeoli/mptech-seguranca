@@ -905,3 +905,29 @@ a{color:inherit}
 .v29-auth-card .v16-auth-metrics span{font-size:12px!important;color:#bfc8cf!important}
 .menu-btn{min-height:44px}.hero .pill{min-height:44px}.v16-footer a{display:inline-block;padding:12px 0}.nav a{padding:11px 0}
 @media(max-width:760px){.v29-brands .meeting-brands-copy h2{font-size:34px!important}.v29-auth-card .v16-auth-metrics span{font-size:11px!important}}
+/* acabamento 18/12 — auditoria de tipografia */
+.hero h1,.v16-auth-intro h2,.v16-b-head h2,.v16-install-title h2,.v16-sol-head h2,.v16-trust-head h2,.v16-guide-head h2,.v16-cov-intro h2,.faq h2,.contact-intro h2,.v29-auth-intro h2,.v29-brands .meeting-brands-copy h2,.v16-results-header h2{font-weight:700;letter-spacing:-.022em;word-spacing:.08em;line-height:1.08;text-wrap:balance}
+.hero h1{letter-spacing:-.028em;line-height:1.04}
+.v16-b-item h3,.v16-install-step h3,.v16-sol-copy h3{letter-spacing:-.012em;word-spacing:.05em}
+.v16-auth-metrics strong{letter-spacing:-.025em}
+.v16-b-head.shell{max-width:var(--max)}
+.v16-b-head h2{max-width:860px}
+.v29-benefits .v16-b-item{min-height:0;gap:28px;padding:26px 24px}
+.v16-b-pip{display:none}
+.v16-b-item p{font-size:15px;line-height:1.55;color:#3d444b}
+.v16-label,.kicker,.form-eyebrow,.overline{font-size:12px;letter-spacing:.1em;font-weight:700}
+.phone small,.v16-b-top span,.v16-install-step span,.v16-results-header span,.cs-reviews-rating small{font-size:11px;letter-spacing:.08em;color:#566069}
+.v16-auth-metrics span{font-size:14px;color:#aeb7bf}
+.v29-brands .meeting-brands-copy h2{font-family:var(--head)}
+.v29-brands .meeting-brands-copy h2 em{font-style:normal;color:#C2530A}
+.hero .pill-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);box-shadow:none}
+.pill{min-height:48px}
+.hero-desc,.v16-b-head>p,.v29-auth-intro p{text-wrap:pretty;max-width:60ch}
+.hero-desc{font-size:clamp(16px,1.3vw,19px);line-height:1.6}
+.menu-btn{min-width:44px;min-height:44px}
+@media(max-width:700px){
+.hero-label{top:76px;font-size:10px;letter-spacing:.06em;padding:7px 10px;white-space:nowrap}
+.hero-content{padding-top:150px}
+.hero .overline{font-size:11px}
+.hero h1{font-size:40px;line-height:1.1}
+}
