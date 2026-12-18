@@ -729,3 +729,5 @@ a{color:inherit}
 .v16-footer-brand a{background:#fff!important;border-radius:12px;padding:10px 18px!important;width:auto!important;display:inline-flex!important}.v16-footer-brand .brand-copy strong{color:#15181d!important}.v16-footer-brand .brand-copy small{color:#C2530A!important}
 .v29-brands .meeting-brands-copy h2{font:800 clamp(36px,4.2vw,56px)/1.03 "Plus Jakarta Sans",sans-serif!important;letter-spacing:-.05em!important}.v29-brands .meeting-brands-copy h2 em{font:inherit!important;font-style:normal!important;color:#C2530A!important;letter-spacing:inherit!important}
 .v29-auth-card .v16-auth-metrics>div{opacity:1!important;transform:none!important}
+.v16-install-img img{object-position:62% 30%!important}
+@media(max-width:760px){.v16-install-img img{object-position:62% 30%!important}}
