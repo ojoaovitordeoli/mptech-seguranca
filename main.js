@@ -63,6 +63,7 @@ let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:tr
 /* ---- certificados ---- */
 const cb=$$('[data-cert]'),cl=cb.map(b=>({src:b.dataset.cert,alt:'Certificado: '+b.dataset.cap,cap:b.dataset.cap}));
 cb.forEach((b,n)=>b.addEventListener('click',()=>amplia(cl,n,b)));
+$('#certT').addEventListener('click',e=>amplia(cl,0,e.currentTarget));
 
 /* ---- mapa e busca de cidade ---- */
 const REG={poa:'Porto Alegre',metro:'Região Metropolitana',serra:'Serra Gaúcha',lit:'Litoral',sc:'Santa Catarina'};
