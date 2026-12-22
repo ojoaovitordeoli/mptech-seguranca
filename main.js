@@ -48,7 +48,7 @@ const links=$$('#nav a'),ver=new Map();new Set(links.map(a=>a.hash)).forEach(h=>
 const barra=$('#barra'),esc=new Map();[$('.hero'),$('#contato'),$('.pe')].forEach(s=>new IntersectionObserver(([x])=>{esc.set(s,x.isIntersecting);barra.hidden=[...esc.values()].some(Boolean)}).observe(s));
 
 /* ---- avaliações no celular ---- */
-$$('[data-mais]').forEach(b=>b.addEventListener('click',()=>{const l=document.getElementById(b.dataset.mais),n=$('.mais',l);l.classList.add('todas');b.setAttribute('aria-expanded','true');b.hidden=true;const f=$('button',n)||n;if(f===n)n.tabIndex=-1;f.focus({preventScroll:true})}));
+$$('[data-mais]').forEach(b=>b.addEventListener('click',()=>{const l=document.getElementById(b.dataset.mais),n=[...l.querySelectorAll('.mais,.m2')].find(x=>!x.offsetParent);l.classList.add('todas');b.setAttribute('aria-expanded','true');b.hidden=true;const f=$('button',n)||n;if(f===n)n.tabIndex=-1;f.focus({preventScroll:true})}));
 
 /* ---- foto ampliada ---- */
 const lb=$('#lb');let lista=[],pos=0,origem=null;
@@ -61,9 +61,8 @@ lb.addEventListener('keydown',e=>{if(lista.length>1&&e.key==='ArrowLeft')mostra(
 let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(lista.length>1&&Math.abs(d)>50)mostra(pos+(d<0?1:-1))});
 
 /* ---- certificados ---- */
-const cb=$$('[data-cert]'),cl=cb.map(b=>({src:b.dataset.cert,alt:'Certificado: '+b.dataset.cap,cap:b.dataset.cap}));let ci=Math.max(0,cb.findIndex(b=>b.hasAttribute('aria-current')));
-cb.forEach((b,n)=>b.addEventListener('click',()=>{ci=n;cb.forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','true');const i=$('#certV img');i.src=cl[n].src;i.alt=cl[n].alt;if(!$('#certV').offsetParent)amplia(cl,n,b)}));
-$('#certV').addEventListener('click',e=>amplia(cl,ci,e.currentTarget));
+const cb=$$('[data-cert]'),cl=cb.map(b=>({src:b.dataset.cert,alt:'Certificado: '+b.dataset.cap,cap:b.dataset.cap}));
+cb.forEach((b,n)=>b.addEventListener('click',()=>amplia(cl,n,b)));
 
 /* ---- mapa e busca de cidade ---- */
 const REG={poa:'Porto Alegre',metro:'Região Metropolitana',serra:'Serra Gaúcha',lit:'Litoral',sc:'Santa Catarina'};
