@@ -67,3 +67,13 @@ h2{font-size:clamp(30px,2.7vw,44px);line-height:1.12;letter-spacing:-.022em}h3{f
 @media(max-width:1180px){.gr{grid-template-columns:repeat(2,1fr)}.nota{grid-column:1/-1}}
 @media(max-width:820px){.av h2{margin-bottom:26px}.gr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1*clamp(20px,5vw,80px));padding-inline:clamp(20px,5vw,80px);scroll-padding-inline:20px;scrollbar-width:none}.gr::-webkit-scrollbar{display:none}.gr>*{flex:0 0 84%;scroll-snap-align:start}.rv{padding:22px}
 .on .shell{grid-template-columns:minmax(0,1fr);gap:0}.on-t{padding:56px 0 0}.on .bt{width:100%}.on figure{padding:26px 0 44px}.on ul{font-size:19px;margin:22px 0}}
+/* v22: abertura em foto cheia */
+.hero{position:relative;display:block;height:calc(100svh - 80px - 100px);min-height:480px;max-height:900px;overflow:hidden}
+.hero-cam{position:absolute;inset:0;display:block}.hero-cam img{width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.hero:not(.hb){background:#0f1c30}.hero:not(.hb) .hero-cam{left:26%}.hero:not(.hb) .hero-cam::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0f1c30 0,rgba(15,28,48,.93) 14%,rgba(15,28,48,.62) 30%,rgba(15,28,48,.16) 45%,rgba(15,28,48,0) 54%)}
+.hero-in{position:relative;z-index:1;height:100%;width:var(--w);margin-inline:auto;padding:0}
+.hero h1{max-width:10.6em;font-size:clamp(38px,min(3.9vw,8.6vh),70px);line-height:1.04}.hero p{max-width:26em;color:#e6ebf2}
+.pv li{padding-block:22px}
+.hb{background:#fff;color:var(--t)}.hb p{color:var(--c)}.hb .hero-cam{left:47%;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:10px;padding:10px 10px 10px 0}.hb .hero-cam img:first-child{grid-row:1/3}.hb .hero-cam img{min-height:0;object-position:30% 50%}
+@media(min-width:821px) and (max-width:1180px){.hero:not(.hb) .hero-cam::after{background:linear-gradient(90deg,#0f1c30 0,rgba(15,28,48,.93) 20%,rgba(15,28,48,.78) 34%,rgba(15,28,48,.2) 50%,rgba(15,28,48,0) 58%)}}
+@media(max-width:820px){.hero{height:calc(100svh - 70px);min-height:560px;max-height:760px}.hero-cam{height:auto}.hero-cam img{object-position:60% 0}.hero:not(.hb) .hero-cam{left:0}.hero:not(.hb) .hero-cam::after{background:linear-gradient(180deg,rgba(10,19,33,0) 30%,rgba(10,19,33,.82) 56%,rgba(10,19,33,.95) 100%)}.hero-in{justify-content:flex-end;padding:0 0 28px}.hero h1{font-size:clamp(34px,9.6vw,54px)}.hero p{margin:12px 0 20px}.hero-a{gap:10px 24px}}
