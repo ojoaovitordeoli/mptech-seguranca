@@ -1052,37 +1052,24 @@ section[id],.faq[id]{scroll-margin-top:84px}
 @media(max-width:900px){}
 @media(max-width:700px){.v9-area{padding:60px 0}.v9-brands{padding:56px 0}.v9-brand-list{grid-template-columns:repeat(2,1fr)}.v9-brand-list li{min-height:100px}}
 
-/* V11: obras em faixa de ponta a ponta */
-.v8-real{padding-top:0}
-.ob-faixa{background:#0d1114;color:#fff;padding:92px 0 0;margin-bottom:84px}
-.ob-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px}
-.ob-cab h2{font:700 clamp(38px,5vw,72px)/1 var(--head);letter-spacing:-.035em;margin:14px 0 0;color:#fff}
-.ob-cab em{font-style:normal;color:#FF9A45}
-.ob-faixa .ob-cab .v16-label{color:#FF9A45!important}
-.ob-cab p{margin:0 0 8px;color:#c3cad0;font-size:17px;max-width:240px}
-.ob-ps{list-style:none;margin:0;padding:0;display:flex;gap:4px;height:clamp(540px,78vh,740px)}
-.ob-p{position:relative;flex:1 1 0;min-width:0;overflow:hidden;background:#1a2025;transition:flex-grow .6s cubic-bezier(.22,1,.36,1)}
-.ob-p.is-open{flex-grow:3.6}
-.ob-p>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ob-p::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 48%,rgba(8,11,13,.62) 74%,rgba(8,11,13,.94))}
-.ob-abre{position:absolute;inset:0;z-index:2;border:0;background:none;padding:28px 24px;color:#fff;display:flex;align-items:flex-end;text-align:left}
-.ob-abre b{font:700 20px/1.2 var(--head);letter-spacing:-.01em;transition:opacity .2s}
-.is-open .ob-abre{pointer-events:none}
-.is-open .ob-abre b{opacity:0}
-.ob-abre:focus-visible{outline:3px solid #FF9A45;outline-offset:-6px}
-.ob-tx{position:absolute;left:36px;bottom:34px;z-index:3;width:440px;max-width:calc(100% - 64px);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .3s,visibility .2s}
-.is-open .ob-tx{opacity:1;visibility:visible;transform:none;transition:opacity .4s .25s,transform .5s .25s,visibility 0s .2s}
-.ob-tx h3{font:700 clamp(30px,3.3vw,48px)/1.04 var(--head);letter-spacing:-.03em;margin:0;color:#fff}
-.ob-tx p{font-size:18px;line-height:1.4;color:#e6eaed;margin:8px 0 20px}
-@media(max-width:860px){
-.ob-faixa{padding:60px 0 16px;margin-bottom:60px}
-.ob-cab{display:block;margin-bottom:26px}
-.ob-cab p{max-width:none;margin:14px 0 0}
-.ob-ps{height:auto;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 8px;scroll-padding:16px;scrollbar-width:none}
-.ob-ps::-webkit-scrollbar{display:none}
-.ob-p,.ob-p.is-open{flex:0 0 86%;height:min(128vw,560px);scroll-snap-align:start;border-radius:18px}
-.ob-abre{display:none}
-.ob-tx,.is-open .ob-tx{left:22px;bottom:24px;max-width:calc(100% - 44px);opacity:1;visibility:visible;transform:none;transition:none}
-.ob-tx h3{font-size:31px}.ob-tx p{font-size:16px;margin:6px 0 16px}
-}
-@media(prefers-reduced-motion:reduce){.ob-p,.ob-tx,.ob-abre b{transition:none!important}}
+
+/* V12: nossas obras */
+.v8-real{padding-top:72px}
+.qb{margin-bottom:84px}
+.qb h2{font:700 clamp(34px,3.7vw,52px)/1.04 var(--head);letter-spacing:-.03em;margin:10px 0 0;color:var(--ink)}
+.qb h2 em{font-style:normal;color:var(--red)}
+.qb h3{font:700 20px/1.2 var(--head);letter-spacing:-.01em;margin:16px 0 0;color:var(--ink)}
+.qb p{font-size:16px;line-height:1.45;color:var(--ink-soft);margin:4px 0 0}
+.qb img{width:100%;object-fit:cover;display:block}
+.qd-top{margin-bottom:26px}.qd li:nth-child(3) img{object-position:60% 63%!important}.qb h2 em{white-space:nowrap}
+.qd{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:5fr 4fr 4fr;gap:6px}
+.qd li{overflow:hidden}
+.qd img{height:clamp(340px,calc(100vh - 292px),660px)}
+.qd li>div{padding:0 24px}
+.qd li:first-child>div{padding-left:max(24px,calc((100vw - var(--max))/2))}
+.qd-mais{margin-top:26px;padding-top:22px;border-top:1px solid #d9dde1;display:flex;justify-content:space-between;align-items:center;gap:32px}
+.qd-mais p{font-size:17px;margin:0}.qd-mais .pill{flex:none}
+.qd-mais b{color:var(--ink)}
+@media(max-width:860px){.v8-real{padding-top:56px}.qb{margin-bottom:56px}.qd-top{margin-bottom:22px}.qd-mais{display:block}.qd-mais .pill{margin-top:18px}
+.qd{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;scroll-padding:16px;scrollbar-width:none}.qd::-webkit-scrollbar{display:none}
+.qd li{scroll-snap-align:start}.qd img{height:min(108vw,480px)}.qd li>div,.qd li:first-child>div{padding:0}.qd-mais p{font-size:16px}}

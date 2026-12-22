@@ -15,6 +15,4 @@ const form=$('#leadForm');if(form)form.addEventListener('submit',e=>{e.preventDe
 
 (()=>{const t=document.querySelector('.v8-track');if(!t)return;const step=()=>{const c=t.querySelector('.v8-cert');return c?c.getBoundingClientRect().width+16:300};document.querySelector('.v8-prev').addEventListener('click',()=>t.scrollBy({left:-step(),behavior:'smooth'}));document.querySelector('.v8-next').addEventListener('click',()=>t.scrollBy({left:step(),behavior:'smooth'}));})();
 
-/* obras: a foto em foco abre */
-(()=>{const p=[...document.querySelectorAll('.ob-p')];const abre=x=>p.forEach(y=>{const a=y===x;y.classList.toggle('is-open',a);y.querySelector('.ob-abre').setAttribute('aria-expanded',String(a))});
-let t;p.forEach(x=>{x.querySelector('.ob-abre').addEventListener('click',()=>abre(x));x.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearTimeout(t);t=setTimeout(()=>abre(x),110)}});x.addEventListener('pointerleave',()=>clearTimeout(t))})})();
+
