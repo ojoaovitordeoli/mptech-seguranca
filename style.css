@@ -1110,3 +1110,6 @@ section[id],.faq[id]{scroll-margin-top:84px}
 .ox-c[aria-pressed=true]{box-shadow:none}.ox-c[aria-pressed=true] img{box-shadow:0 0 0 3px var(--red)}
 }
 @media(prefers-reduced-motion:reduce){.ox-f,.ox-f img,.ox-t,.ox-t.on,.ox-c{transition:none}.ox-f img{transform:none}}
+
+/* v15 */
+.ox .v16-label{color:#ffb277;text-shadow:0 1px 10px rgba(8,16,26,.55)}
