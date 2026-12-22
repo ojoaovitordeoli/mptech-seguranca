@@ -1113,3 +1113,6 @@ section[id],.faq[id]{scroll-margin-top:84px}
 
 /* v15 */
 .ox .v16-label{color:#ffb277;text-shadow:0 1px 10px rgba(8,16,26,.55)}
+
+/* v16: rosto do tecnico visivel no tablet */
+@media(min-width:700px) and (max-width:1100px){.ox .ox-f img[src*="t-altura"]{object-position:50% 45%}}
