@@ -16,3 +16,6 @@ const form=$('#leadForm');if(form)form.addEventListener('submit',e=>{e.preventDe
 (()=>{const t=document.querySelector('.v8-track');if(!t)return;const step=()=>{const c=t.querySelector('.v8-cert');return c?c.getBoundingClientRect().width+16:300};document.querySelector('.v8-prev').addEventListener('click',()=>t.scrollBy({left:-step(),behavior:'smooth'}));document.querySelector('.v8-next').addEventListener('click',()=>t.scrollBy({left:step(),behavior:'smooth'}));})();
 
 
+
+/* obras: o cartao escolhido vira a foto grande */
+(()=>{const s=document.querySelector('.ox');if(!s)return;const f=[...s.querySelectorAll('.ox-f')],t=[...s.querySelectorAll('.ox-t')],b=[...s.querySelectorAll('.ox-c')];b.forEach((x,i)=>x.addEventListener('click',()=>{[f,t].forEach(l=>l.forEach((y,k)=>y.classList.toggle('on',k===i)));b.forEach((y,k)=>y.setAttribute('aria-pressed',String(k===i)))}))})();
