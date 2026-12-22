@@ -1011,22 +1011,22 @@ section[id],.faq[id]{scroll-margin-top:84px}
 @media(max-width:1050px){.v8-shot{aspect-ratio:4/5}}
 
 /* V09: serviços reais, marcas, cidades e horário (pedidos do Marlon, 18 a 21/12) */
-.ob-track{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.ob-track::-webkit-scrollbar{display:none}
-.ob-slide{scroll-snap-align:start;display:grid;grid-template-columns:62% 38%;border-radius:24px;overflow:hidden;background:#11161b;height:520px}
-.ob-slide>img{width:100%;height:100%;min-height:0;object-fit:cover;display:block}
-.ob-text{padding:44px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;color:#fff}
-.ob-text span{font-size:12px;font-weight:700;letter-spacing:.09em;color:#FF9A45}
-.ob-text h3{font:700 clamp(28px,2.7vw,38px)/1.1 var(--head);letter-spacing:-.022em;margin:12px 0 0;color:#fff}
-.ob-text p{font-size:17px;line-height:1.55;color:#c9d0d6;margin:14px 0 28px}
-.ob-thumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:16px}
-.ob-thumb{appearance:none;border:0;background:none;padding:0;text-align:left;cursor:pointer;color:var(--ink-soft);font:inherit}
-.ob-thumb img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:12px;opacity:.62;transition:opacity .2s ease}
-.ob-thumb b{display:block;font-size:13px;line-height:1.35;font-weight:600;margin-top:9px;padding-top:0}
-.ob-thumb:hover img,.ob-thumb[aria-current] img{opacity:1}
-.ob-thumb[aria-current] img{outline:3px solid var(--red);outline-offset:2px}
-.ob-thumb[aria-current] b{color:var(--ink)}
-.ob-thumb:focus-visible{outline:3px solid var(--ink);outline-offset:6px;border-radius:8px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .v9-brands{padding:76px 0;background:#fff;border-top:1px solid var(--line)}
 .v9-brands-in{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center}
 .v9-brands .v8-head{margin:0}
@@ -1049,5 +1049,40 @@ section[id],.faq[id]{scroll-margin-top:84px}
 .v16-results .cs-reviews-cta{display:flex!important;justify-content:center!important;width:100%!important;max-width:none!important;padding:0!important;margin:4px 0 0!important;grid-column:1/-1}
 
 @media(max-width:1050px){.v9-brands-in,.v9-area-in{grid-template-columns:1fr;gap:32px}}
-@media(max-width:900px){.ob-slide{grid-template-columns:1fr;height:auto;grid-template-rows:auto 1fr}.ob-slide>img{aspect-ratio:4/3;height:auto}.ob-text{padding:24px 22px 26px;justify-content:flex-start}.ob-text p{font-size:16px;margin:10px 0 20px;flex:1}.ob-text h3{font-size:26px}.ob-track{grid-auto-columns:88%;gap:10px}.ob-slide{border-radius:18px}.ob-thumbs{display:none}}
+@media(max-width:900px){}
 @media(max-width:700px){.v9-area{padding:60px 0}.v9-brands{padding:56px 0}.v9-brand-list{grid-template-columns:repeat(2,1fr)}.v9-brand-list li{min-height:100px}}
+
+/* V11: obras em faixa de ponta a ponta */
+.v8-real{padding-top:0}
+.ob-faixa{background:#0d1114;color:#fff;padding:92px 0 0;margin-bottom:84px}
+.ob-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px}
+.ob-cab h2{font:700 clamp(38px,5vw,72px)/1 var(--head);letter-spacing:-.035em;margin:14px 0 0;color:#fff}
+.ob-cab em{font-style:normal;color:#FF9A45}
+.ob-faixa .ob-cab .v16-label{color:#FF9A45!important}
+.ob-cab p{margin:0 0 8px;color:#c3cad0;font-size:17px;max-width:240px}
+.ob-ps{list-style:none;margin:0;padding:0;display:flex;gap:4px;height:clamp(540px,78vh,740px)}
+.ob-p{position:relative;flex:1 1 0;min-width:0;overflow:hidden;background:#1a2025;transition:flex-grow .6s cubic-bezier(.22,1,.36,1)}
+.ob-p.is-open{flex-grow:3.6}
+.ob-p>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ob-p::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 48%,rgba(8,11,13,.62) 74%,rgba(8,11,13,.94))}
+.ob-abre{position:absolute;inset:0;z-index:2;border:0;background:none;padding:28px 24px;color:#fff;display:flex;align-items:flex-end;text-align:left}
+.ob-abre b{font:700 20px/1.2 var(--head);letter-spacing:-.01em;transition:opacity .2s}
+.is-open .ob-abre{pointer-events:none}
+.is-open .ob-abre b{opacity:0}
+.ob-abre:focus-visible{outline:3px solid #FF9A45;outline-offset:-6px}
+.ob-tx{position:absolute;left:36px;bottom:34px;z-index:3;width:440px;max-width:calc(100% - 64px);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .3s,visibility .2s}
+.is-open .ob-tx{opacity:1;visibility:visible;transform:none;transition:opacity .4s .25s,transform .5s .25s,visibility 0s .2s}
+.ob-tx h3{font:700 clamp(30px,3.3vw,48px)/1.04 var(--head);letter-spacing:-.03em;margin:0;color:#fff}
+.ob-tx p{font-size:18px;line-height:1.4;color:#e6eaed;margin:8px 0 20px}
+@media(max-width:860px){
+.ob-faixa{padding:60px 0 16px;margin-bottom:60px}
+.ob-cab{display:block;margin-bottom:26px}
+.ob-cab p{max-width:none;margin:14px 0 0}
+.ob-ps{height:auto;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 8px;scroll-padding:16px;scrollbar-width:none}
+.ob-ps::-webkit-scrollbar{display:none}
+.ob-p,.ob-p.is-open{flex:0 0 86%;height:min(128vw,560px);scroll-snap-align:start;border-radius:18px}
+.ob-abre{display:none}
+.ob-tx,.is-open .ob-tx{left:22px;bottom:24px;max-width:calc(100% - 44px);opacity:1;visibility:visible;transform:none;transition:none}
+.ob-tx h3{font-size:31px}.ob-tx p{font-size:16px;margin:6px 0 16px}
+}
+@media(prefers-reduced-motion:reduce){.ob-p,.ob-tx,.ob-abre b{transition:none!important}}
