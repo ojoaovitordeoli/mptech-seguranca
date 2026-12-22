@@ -9,3 +9,5 @@ const form=$('#leadForm');if(form)form.addEventListener('submit',e=>{e.preventDe
 
 $$('[data-go]').forEach(b=>b.addEventListener('click',()=>{const t=document.getElementById(b.dataset.t),c=t.firstElementChild,g=parseFloat(getComputedStyle(t).columnGap)||0;t.scrollBy({left:Number(b.dataset.go)*(c.getBoundingClientRect().width+g),behavior:'smooth'})}));
 const bar=$('.mobile-cta'),hero=$('.hero');if(bar&&hero&&'IntersectionObserver'in window)new IntersectionObserver(e=>bar.classList.toggle('on',!e[0].isIntersecting)).observe(hero);else bar?.classList.add('on');
+
+const qf=$('#quickForm');if(qf)qf.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(qf);window.open(wa('Quero pedir um orçamento.\nLugar: '+f.get('q-lugar')+'\nServiço: '+f.get('q-servico')),'_blank','noopener')});
